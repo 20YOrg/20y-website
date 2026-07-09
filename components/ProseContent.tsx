@@ -22,6 +22,9 @@ function ChartPlaceholder() {
 const CHART_COMPONENTS: Record<string, React.ComponentType> = {
   'halving-timeline': dynamic(() => import('./charts/HalvingTimelineChart'), { ssr: false, loading: ChartPlaceholder }),
   'global-assets':    dynamic(() => import('./charts/GlobalAssetsChart'),    { ssr: false, loading: ChartPlaceholder }),
+  'btc-eth-q2':       dynamic(() => import('./charts/BtcEthQ2Chart'),        { ssr: false, loading: ChartPlaceholder }),
+  'fear-greed-q2':    dynamic(() => import('./charts/FearGreedQ2Chart'),     { ssr: false, loading: ChartPlaceholder }),
+  'rwa-growth-q2':    dynamic(() => import('./charts/RwaGrowthQ2Chart'),     { ssr: false, loading: ChartPlaceholder }),
 }
 
 function parseSegments(html: string): Array<{ type: 'html'; content: string } | { type: 'chart'; id: string }> {

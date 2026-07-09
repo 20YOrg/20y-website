@@ -6,6 +6,9 @@ import FearGreedQ1Chart from './charts/FearGreedQ1Chart'
 import HyperliquidQ1Chart from './charts/HyperliquidQ1Chart'
 import GlobalAssetsChart from './charts/GlobalAssetsChart'
 import HalvingTimelineChart from './charts/HalvingTimelineChart'
+import BtcEthQ2Chart from './charts/BtcEthQ2Chart'
+import FearGreedQ2Chart from './charts/FearGreedQ2Chart'
+import RwaGrowthQ2Chart from './charts/RwaGrowthQ2Chart'
 
 /* ── Chart registry ───────────────────────────────────────
    To add a new chart:
@@ -19,6 +22,9 @@ const CHARTS: Record<string, ComponentType> = {
   'hyperliquid-q1':    HyperliquidQ1Chart,
   'global-assets':     GlobalAssetsChart,
   'halving-timeline':  HalvingTimelineChart,
+  'btc-eth-q2':        BtcEthQ2Chart,
+  'fear-greed-q2':     FearGreedQ2Chart,
+  'rwa-growth-q2':     RwaGrowthQ2Chart,
 }
 
 const SHORTCODE = /\{\{chart:([^}]+)\}\}/g
