@@ -29,7 +29,9 @@ const CHART_COMPONENTS: Record<string, React.ComponentType> = {
 
 function parseSegments(html: string): Array<{ type: 'html'; content: string } | { type: 'chart'; id: string }> {
   const segments: Array<{ type: 'html'; content: string } | { type: 'chart'; id: string }> = []
-  const regex = /\{\{chart:([a-z0-9-]+)\}\}/g
+  // Match any name inside {{chart:...}}, then normalize dashes: Directus's
+  // rich-text editor may turn hyphens into en/em dashes (U+2013, U+2014, …).
+  const regex = /\{\{chart:([^}]+)\}\}/g
   let last = 0
   let match: RegExpExecArray | null
 
@@ -37,7 +39,7 @@ function parseSegments(html: string): Array<{ type: 'html'; content: string } | 
     if (match.index > last) {
       segments.push({ type: 'html', content: html.slice(last, match.index) })
     }
-    segments.push({ type: 'chart', id: match[1] })
+    segments.push({ type: 'chart', id: match[1].trim().replace(/[‐-―−]/g, '-') })
     last = match.index + match[0].length
   }
 

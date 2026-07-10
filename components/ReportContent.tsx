@@ -38,8 +38,10 @@ export default function ReportContent({ html }: { html: string }) {
     <div className="report-content">
       {parts.map((part, i) => {
         if (i % 2 === 1) {
-          // odd indexes are chart names
-          const name = part.trim()
+          // odd indexes are chart names.
+          // Directus's rich-text editor may "beautify" hyphens into en/em
+          // dashes (U+2013, U+2014, etc.), so normalize them back first.
+          const name = part.trim().replace(/[‐-―−]/g, '-')
           const ChartComponent = CHARTS[name]
           if (!ChartComponent) {
             // Unknown chart — show a placeholder so authors know the name is wrong
