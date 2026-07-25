@@ -215,6 +215,29 @@ export async function getCurrentUser(token: string) {
   }
 }
 
+export interface InvestorContact {
+  email: string
+  investor_name: string
+}
+
+export async function getActiveInvestors(): Promise<InvestorContact[]> {
+  if (!BASE || !TOKEN) return []
+  try {
+    const res = await fetch(
+      `${BASE}/items/investors?filter[status][_eq]=active&fields=email,investor_name&limit=-1`,
+      {
+        headers: { Authorization: `Bearer ${TOKEN}` },
+        cache: 'no-store',
+      }
+    )
+    if (!res.ok) return []
+    const json = await res.json()
+    return json.data ?? []
+  } catch {
+    return []
+  }
+}
+
 export async function getInvestorByEmail(email: string): Promise<Investor | null> {
   if (!BASE || !TOKEN) return null
   try {
