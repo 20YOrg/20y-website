@@ -229,6 +229,7 @@ function PrinciplesV2() {
 
       <section className={`principles-v2-shell principles-v2-section${locale === 'zh' ? ' is-zh' : ''}`}>
         <div className="principles-v2-section-head">
+          <p className="principles-v2-kicker">{t('belief.label')}</p>
           <h2>{t('belief.heading')}</h2>
         </div>
         <div className="principles-v2-belief">
@@ -249,6 +250,7 @@ function PrinciplesV2() {
 
       <section className={`principles-v2-shell principles-v2-section${locale === 'zh' ? ' is-zh' : ''}`}>
         <div className="principles-v2-section-head">
+          <p className="principles-v2-kicker">{t('principles.label')}</p>
           <h2>{t('principles.heading')}</h2>
         </div>
         <div className="principles-v2-principles">
@@ -291,7 +293,7 @@ function PrinciplesV2() {
         .principles-v2-hero h1,
         .principles-v2-section h2 {
           margin: 0;
-          color: #151515;
+          color: #1a1a1a;
           font-family: var(--font-serif);
           font-weight: 400;
           letter-spacing: 0;
@@ -300,23 +302,23 @@ function PrinciplesV2() {
 
         .principles-v2-hero h1 {
           margin-top: 20px;
-          font-size: clamp(50px, 8vw, 96px);
-          line-height: 0.94;
+          font-size: clamp(40px, 7vw, 84px);
+          line-height: 0.98;
         }
 
         .principles-v2-copy.is-zh h1 {
           max-width: 620px;
           font-family: var(--font-sans);
-          font-size: clamp(42px, 6vw, 68px);
+          font-size: clamp(32px, 5.5vw, 58px);
           font-weight: 500;
-          line-height: 1.12;
+          line-height: 1.2;
           text-wrap: balance;
         }
 
         .principles-v2-copy.is-es h1 {
           max-width: 560px;
-          font-size: clamp(46px, 6.2vw, 78px);
-          line-height: 1.02;
+          font-size: clamp(38px, 6vw, 70px);
+          line-height: 1.04;
         }
 
         .principles-v2-copy.is-zh .principles-v2-lead {
@@ -328,7 +330,7 @@ function PrinciplesV2() {
         .principles-v2-lead {
           margin: 0;
           max-width: 520px;
-          color: #444444;
+          color: #4a4a4a;
           font-family: var(--font-sans);
           font-size: 17px;
           line-height: 1.75;
@@ -360,11 +362,11 @@ function PrinciplesV2() {
           transform: translate(-50%, -50%);
           border-radius: 50%;
           background:
-            radial-gradient(circle, transparent 0 22%, rgba(21, 21, 21, 0.13) 22.1% 22.25%, transparent 22.35%),
-            radial-gradient(circle, transparent 0 32%, rgba(21, 21, 21, 0.1) 32.1% 32.25%, transparent 32.35%),
-            radial-gradient(circle, transparent 0 45%, rgba(21, 21, 21, 0.075) 45.1% 45.25%, transparent 45.35%),
-            radial-gradient(circle, transparent 0 59%, rgba(21, 21, 21, 0.055) 59.1% 59.25%, transparent 59.35%),
-            radial-gradient(circle, transparent 0 74%, rgba(21, 21, 21, 0.04) 74.1% 74.25%, transparent 74.35%);
+            radial-gradient(circle, transparent 0 22%, rgba(26, 26, 26, 0.13) 22.1% 22.25%, transparent 22.35%),
+            radial-gradient(circle, transparent 0 32%, rgba(26, 26, 26, 0.1) 32.1% 32.25%, transparent 32.35%),
+            radial-gradient(circle, transparent 0 45%, rgba(26, 26, 26, 0.075) 45.1% 45.25%, transparent 45.35%),
+            radial-gradient(circle, transparent 0 59%, rgba(26, 26, 26, 0.055) 59.1% 59.25%, transparent 59.35%),
+            radial-gradient(circle, transparent 0 74%, rgba(26, 26, 26, 0.04) 74.1% 74.25%, transparent 74.35%);
           z-index: 0;
           pointer-events: none;
         }
@@ -378,7 +380,7 @@ function PrinciplesV2() {
           transform: translate(-50%, -50%);
           display: grid;
           place-items: center;
-          border: 1px solid #151515;
+          border: 1px solid #1a1a1a;
           border-radius: 50%;
           background: #ffffff;
           z-index: 3;
@@ -386,7 +388,7 @@ function PrinciplesV2() {
 
         .principles-v2-core span {
           font-family: var(--font-serif);
-          font-size: 42px;
+          font-size: 38px;
           line-height: 1;
         }
 
@@ -395,7 +397,7 @@ function PrinciplesV2() {
           content: "";
           position: absolute;
           inset: -22px;
-          border: 1px solid rgba(21, 21, 21, 0.2);
+          border: 1px solid rgba(26, 26, 26, 0.2);
           border-radius: 50%;
           animation: principles-v2-orbit 12s linear infinite;
         }
@@ -411,9 +413,9 @@ function PrinciplesV2() {
           width: 148px;
           min-height: 82px;
           padding: 15px 16px;
-          border: 1px solid #151515;
+          border: 1px solid #1a1a1a;
           background: #ffffff;
-          color: #151515;
+          color: #1a1a1a;
           text-align: left;
           transition: transform 180ms ease, background 180ms ease, color 180ms ease, opacity 180ms ease, border-color 180ms ease;
           z-index: 2;
@@ -421,15 +423,19 @@ function PrinciplesV2() {
 
         .principles-v2-node small {
           display: block;
-          margin-bottom: 5px;
-          color: #777777;
-          font-size: 12px;
+          margin-bottom: 6px;
+          color: #7a7a7a;
+          font-family: var(--font-mono);
+          font-size: 10px;
+          font-weight: 600;
+          letter-spacing: 0.12em;
+          text-transform: uppercase;
         }
 
         .principles-v2-node strong {
           display: block;
           font-family: var(--font-serif);
-          font-size: 30px;
+          font-size: 26px;
           font-weight: 400;
           line-height: 1;
         }
@@ -442,22 +448,22 @@ function PrinciplesV2() {
         }
 
         .principles-v2-stage.is-zh .principles-v2-node strong {
-          font-size: 24px;
+          font-size: 21px;
           line-height: 1.18;
         }
 
         .principles-v2-stage.is-zh .principles-v2-core span {
-          font-size: 34px;
+          font-size: 30px;
         }
 
         .principles-v2-stage.is-zh .principles-v2-readout strong {
-          font-size: 21px;
+          font-size: 19px;
           line-height: 1.25;
         }
 
         .principles-v2-node.old {
           border-color: #e5e5e5;
-          color: #444444;
+          color: #4a4a4a;
           cursor: pointer;
         }
 
@@ -482,8 +488,8 @@ function PrinciplesV2() {
         .principles-v2-node.old:focus-visible,
         .principles-v2-node.old.is-source {
           transform: translateX(7px);
-          border-color: #151515;
-          color: #151515;
+          border-color: #1a1a1a;
+          color: #1a1a1a;
           outline: none;
         }
 
@@ -505,7 +511,7 @@ function PrinciplesV2() {
 
         .principles-v2-paths path {
           fill: none;
-          stroke: #151515;
+          stroke: #1a1a1a;
           stroke-width: 1;
           stroke-dasharray: 4 12;
           opacity: 0.36;
@@ -537,7 +543,7 @@ function PrinciplesV2() {
           padding: 18px 0 0;
           margin: 0;
           background: transparent;
-          border-top: 1px solid rgba(21, 21, 21, 0.35);
+          border-top: 1px solid rgba(26, 26, 26, 0.35);
           text-align: center;
           z-index: 4;
         }
@@ -546,16 +552,16 @@ function PrinciplesV2() {
           display: block;
           margin-bottom: 6px;
           font-family: var(--font-serif);
-          font-size: 24px;
+          font-size: 21px;
           font-weight: 400;
-          line-height: 1.05;
+          line-height: 1.15;
         }
 
         .principles-v2-readout span {
           display: block;
           margin: 0 auto;
           max-width: 520px;
-          color: #444444;
+          color: #4a4a4a;
           font-size: 14px;
           line-height: 1.55;
         }
@@ -574,7 +580,7 @@ function PrinciplesV2() {
         .principles-v2-ticker span {
           padding: 18px 0;
           white-space: nowrap;
-          color: #444444;
+          color: #4a4a4a;
           font-family: var(--font-serif);
           font-size: 24px;
         }
@@ -591,25 +597,35 @@ function PrinciplesV2() {
         }
 
         .principles-v2-section {
-          padding: 96px 0 72px;
+          padding: 96px 0;
         }
 
         .principles-v2-section-head {
-          margin-bottom: 42px;
+          margin-bottom: 40px;
+        }
+
+        .principles-v2-kicker {
+          margin: 0 0 14px;
+          color: #7a7a7a;
+          font-family: var(--font-mono);
+          font-size: 10px;
+          font-weight: 600;
+          letter-spacing: 0.12em;
+          text-transform: uppercase;
         }
 
         .principles-v2-section h2 {
           max-width: 760px;
-          font-size: clamp(34px, 4.8vw, 58px);
-          line-height: 1.03;
+          font-size: clamp(28px, 3.4vw, 38px);
+          font-weight: 500;
+          line-height: 1.25;
         }
 
         .principles-v2-section.is-zh h2 {
           max-width: 720px;
           font-family: var(--font-sans);
-          font-size: clamp(30px, 4vw, 46px);
           font-weight: 500;
-          line-height: 1.2;
+          line-height: 1.3;
         }
 
         .principles-v2-section.is-zh .principles-v2-belief-dark strong,
@@ -619,19 +635,19 @@ function PrinciplesV2() {
         }
 
         .principles-v2-section.is-zh .principles-v2-belief-dark strong {
-          font-size: clamp(40px, 6vw, 68px);
+          font-size: clamp(36px, 5.5vw, 60px);
           line-height: 1.05;
         }
 
         .principles-v2-section.is-zh .principles-v2-principle h3 {
-          font-size: 28px;
-          line-height: 1.2;
+          font-size: 24px;
+          line-height: 1.3;
         }
 
         .principles-v2-compare p,
         .principles-v2-principle p {
           margin: 0;
-          color: #444444;
+          color: #4a4a4a;
           font-size: 15px;
           line-height: 1.65;
         }
@@ -660,9 +676,9 @@ function PrinciplesV2() {
 
         .principles-v2-belief-dark strong {
           font-family: var(--font-serif);
-          font-size: clamp(52px, 8vw, 96px);
+          font-size: clamp(44px, 6.5vw, 76px);
           font-weight: 400;
-          line-height: 0.88;
+          line-height: 0.92;
         }
 
         .principles-v2-belief-light {
@@ -677,7 +693,7 @@ function PrinciplesV2() {
           grid-template-columns: 110px minmax(0, 1fr);
           gap: 24px;
           padding: 22px 0;
-          border-bottom: 1px solid rgba(21, 21, 21, 0.14);
+          border-bottom: 1px solid rgba(26, 26, 26, 0.14);
         }
 
         .principles-v2-compare:last-child {
@@ -686,7 +702,7 @@ function PrinciplesV2() {
 
         .principles-v2-compare b {
           font-family: var(--font-serif);
-          font-size: 30px;
+          font-size: 24px;
           font-weight: 400;
         }
 
@@ -705,21 +721,24 @@ function PrinciplesV2() {
         }
 
         .principles-v2-principle + .principles-v2-principle {
-          border-top: 1px solid rgba(21, 21, 21, 0.12);
+          border-top: 1px solid rgba(26, 26, 26, 0.12);
         }
 
         .principles-v2-principle em {
-          color: #777777;
+          color: #7a7a7a;
           font-style: normal;
-          font-size: 13px;
+          font-family: var(--font-mono);
+          font-size: 11px;
+          font-weight: 600;
+          letter-spacing: 0.12em;
         }
 
         .principles-v2-principle h3 {
           margin: 0;
           font-family: var(--font-serif);
-          font-size: 34px;
+          font-size: 26px;
           font-weight: 500;
-          line-height: 1.04;
+          line-height: 1.2;
         }
 
         .principles-v2-principle p {
@@ -828,15 +847,15 @@ function PrinciplesV2() {
 
           .principles-v2-node small {
             margin-bottom: 3px;
-            font-size: 11px;
+            font-size: 9px;
           }
 
           .principles-v2-node strong {
-            font-size: 22px;
+            font-size: 20px;
           }
 
           .principles-v2-stage.is-zh .principles-v2-node strong {
-            font-size: 19px;
+            font-size: 18px;
             line-height: 1.15;
           }
 

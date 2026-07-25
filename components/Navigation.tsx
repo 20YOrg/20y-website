@@ -151,8 +151,10 @@ export default function Navigation() {
 
   return (
     <header style={{
-      borderBottom: '1px solid #e5e5e5',
-      backgroundColor: '#ffffff',
+      borderBottom: '1px solid rgba(0,0,0,0.05)',
+      backgroundColor: 'rgba(255,255,255,0.7)',
+      backdropFilter: 'blur(12px)',
+      WebkitBackdropFilter: 'blur(12px)',
       position: 'sticky',
       top: 0,
       zIndex: 50,
@@ -170,29 +172,31 @@ export default function Navigation() {
           onClick={() => setOpen(false)}
           style={{
             fontFamily: 'var(--font-serif)',
-            fontSize: 20,
+            fontSize: 19,
             color: '#1a1a1a',
             fontWeight: 500,
             textDecoration: 'none',
-            letterSpacing: '0.02em',
+            letterSpacing: '0.1em',
           }}
         >
-          2ØY Fund
+          2ØY FUND
         </Link>
 
         {/* Desktop center links */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden md:flex items-center gap-10">
           {navLinks.map(({ href, label }) => (
             <Link
               key={href}
               href={href}
               style={{
-                fontFamily: 'var(--font-sans)',
-                fontSize: 14,
-                fontWeight: 700,
+                fontFamily: 'var(--font-mono)',
+                fontSize: 11,
+                fontWeight: 500,
+                textTransform: 'uppercase',
+                letterSpacing: '0.14em',
                 textDecoration: 'none',
               }}
-              className="text-[#1a1a1a] hover:text-[#1C4A60] transition-colors"
+              className="text-black/50 hover:text-[#1C4A60] transition-colors"
             >
               {label}
             </Link>
@@ -256,10 +260,10 @@ export default function Navigation() {
             top: 64,
             left: 0,
             right: 0,
-            backgroundColor: 'rgba(250, 250, 250, 0.82)',
+            backgroundColor: 'rgba(255, 255, 255, 0.85)',
             backdropFilter: 'blur(12px)',
             WebkitBackdropFilter: 'blur(12px)',
-            borderBottom: '1px solid #e5e5e5',
+            borderBottom: '1px solid rgba(0,0,0,0.05)',
             zIndex: 100,
             animation: 'slideDown 0.65s cubic-bezier(0.16, 1, 0.3, 1)',
           }}
@@ -270,14 +274,16 @@ export default function Navigation() {
               href={href}
               onClick={() => setOpen(false)}
               style={{
-                fontFamily: 'var(--font-sans)',
-                fontSize: 15,
-                fontWeight: 700,
+                fontFamily: 'var(--font-mono)',
+                fontSize: 12,
+                fontWeight: 500,
+                textTransform: 'uppercase',
+                letterSpacing: '0.12em',
                 textDecoration: 'none',
                 padding: '14px 20px',
                 display: 'block',
               }}
-              className="text-[#1a1a1a] hover:text-[#1C4A60] transition-colors"
+              className="text-black/60 hover:text-[#1C4A60] transition-colors"
             >
               {label}
             </Link>

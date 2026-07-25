@@ -32,11 +32,14 @@ export default function UserMenu({ locale, onClose }: UserMenuProps) {
         href="/auth/login"
         onClick={onClose}
         style={{
-          fontFamily: 'var(--font-sans)',
-          fontSize: 14,
-          fontWeight: 600,
+          fontFamily: 'var(--font-mono)',
+          fontSize: 11,
+          fontWeight: 500,
+          textTransform: 'uppercase',
+          letterSpacing: '0.12em',
           border: '1px solid #1C4A60',
-          padding: '6px 14px',
+          borderRadius: 999,
+          padding: '7px 16px',
           backgroundColor: '#1C4A60',
           color: '#ffffff',
         }}

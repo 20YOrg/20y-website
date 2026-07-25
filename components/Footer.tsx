@@ -7,12 +7,12 @@ import { usePathname } from 'next/navigation'
 import { normalizeEmail } from '@/lib/email'
 
 const LABEL_STYLE: React.CSSProperties = {
-  fontFamily: 'var(--font-sans)',
+  fontFamily: 'var(--font-mono)',
   fontSize: 10,
-  fontWeight: 600,
+  fontWeight: 500,
   color: '#7a7a7a',
   textTransform: 'uppercase',
-  letterSpacing: '0.12em',
+  letterSpacing: '0.16em',
   marginBottom: 14,
 }
 
@@ -60,7 +60,7 @@ export default function Footer() {
   }
 
   return (
-    <footer style={{ backgroundColor: '#fafafa' }}>
+    <footer style={{ backgroundColor: '#FBFBFC', borderTop: '1px solid rgba(0,0,0,0.04)' }}>
       {/* Main columns */}
       <div
         className="mx-auto px-5 md:px-8 py-12 md:py-16 grid grid-cols-2 md:grid-cols-4 gap-10 md:gap-8"
@@ -218,25 +218,15 @@ export default function Footer() {
         >
           <p
             style={{
-              fontFamily: 'var(--font-sans)',
+              fontFamily: 'var(--font-mono)',
               fontSize: 10,
-              fontWeight: 300,
+              fontWeight: 400,
               color: '#b0b0b0',
-              letterSpacing: '0.02em',
+              letterSpacing: '0.06em',
+              textTransform: 'uppercase',
             }}
           >
             © {new Date().getFullYear()} 2ØY Fund. All rights reserved.
-          </p>
-          <p
-            style={{
-              fontFamily: 'var(--font-sans)',
-              fontSize: 10,
-              fontWeight: 300,
-              color: '#b0b0b0',
-              letterSpacing: '0.02em',
-            }}
-          >
-            {t('confidential')}
           </p>
         </div>
       </div>

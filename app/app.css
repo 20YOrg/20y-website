@@ -5,8 +5,9 @@
   --color-brand-mid: #4a4a4a;
   --color-brand-light: #7a7a7a;
   --color-brand-border: #e5e5e5;
-  --font-serif: var(--cormorant), Georgia, serif;
-  --font-sans: var(--inter), 'Helvetica Neue', sans-serif;
+  --font-serif: var(--cormorant), 'Songti SC', 'Noto Serif SC', Georgia, serif;
+  --font-sans: var(--inter), 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', sans-serif;
+  --font-mono: var(--jetbrains-mono), 'PingFang SC', 'SF Mono', monospace;
 }
 
 html,
@@ -48,3 +49,45 @@ input, select, textarea {
     transform: translateY(0);
   }
 }
+
+/* Scroll/entry reveal — see components/ScrollReveal.tsx */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  filter: blur(4px);
+  transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1), transform 0.9s cubic-bezier(0.16, 1, 0.3, 1), filter 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal[data-visible='true'] {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0px);
+}
+
+/* Coordinate-grid backdrop — pure CSS, no canvas. Fades out toward the edges. */
+.math-grid {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(28, 74, 96, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(28, 74, 96, 0.055) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(ellipse 65% 50% at 50% 26%, black 0%, transparent 75%);
+  mask-image: radial-gradient(ellipse 65% 50% at 50% 26%, black 0%, transparent 75%);
+}
+
+/* Precision corner brackets — reveal on hover, instrument/reticle feel */
+.bracket-corner {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-color: #1C4A60;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.group:hover .bracket-corner { opacity: 1; }
+.bracket-corner.tl { top: -1px; left: -1px; border-top: 1.5px solid; border-left: 1.5px solid; }
+.bracket-corner.tr { top: -1px; right: -1px; border-top: 1.5px solid; border-right: 1.5px solid; }
+.bracket-corner.bl { bottom: -1px; left: -1px; border-bottom: 1.5px solid; border-left: 1.5px solid; }
+.bracket-corner.br { bottom: -1px; right: -1px; border-bottom: 1.5px solid; border-right: 1.5px solid; }
