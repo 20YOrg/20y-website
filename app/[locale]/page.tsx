@@ -5,7 +5,8 @@ import HomeSubscribeForm from './HomeSubscribeForm'
 import ScrollReveal from '@/components/ScrollReveal'
 import AxisRule from '@/components/AxisRule'
 import WorldMap from '@/components/WorldMap'
-import SwirlTexture from '@/components/SwirlTexture'
+import GoldenSpiral from '@/components/GoldenSpiral'
+import GoldenRatioFigure from '@/components/GoldenRatioFigure'
 
 const MONO_LABEL: React.CSSProperties = {
   fontFamily: 'var(--font-mono)',
@@ -33,7 +34,24 @@ export default async function HomePage() {
 
       <div className="relative z-10">
         {/* Hero */}
-        <section className="min-h-[80vh] flex items-center justify-center px-5 md:px-8 py-24">
+        <section className="relative min-h-[80vh] flex items-center justify-center px-5 md:px-8 py-24">
+          {/* φ backdrop — golden-rectangle construction at whisper contrast */}
+          <div
+            aria-hidden
+            style={{
+              position: 'absolute',
+              inset: 0,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              pointerEvents: 'none',
+              overflow: 'hidden',
+            }}
+          >
+            <div style={{ width: 'min(88vw, 880px)' }}>
+              <GoldenSpiral />
+            </div>
+          </div>
           <ScrollReveal immediate>
             <div className="text-center mx-auto" style={{ maxWidth: 760 }}>
               <h1
@@ -137,10 +155,11 @@ export default async function HomePage() {
           <section style={{ textAlign: 'center' }}>
             <div style={{ maxWidth: 640, margin: '0 auto', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
 
-              {/* Badge — concentric rings echo the coordinate-grid motif */}
+              {/* Badge — ring gaps grow by φ (14, 14φ, 14φ²), a quiet golden-ratio nod */}
               <div style={{ position: 'relative', width: 180, height: 180, marginBottom: 40, flexShrink: 0 }}>
-                <div style={{ position: 'absolute', inset: -28, borderRadius: '50%', border: '1px solid rgba(28,74,96,0.08)' }} />
-                <div style={{ position: 'absolute', inset: -14, borderRadius: '50%', border: '1px solid rgba(28,74,96,0.12)' }} />
+                <div style={{ position: 'absolute', inset: -73, borderRadius: '50%', border: '1px solid rgba(28,74,96,0.05)' }} />
+                <div style={{ position: 'absolute', inset: -37, borderRadius: '50%', border: '1px solid rgba(28,74,96,0.09)' }} />
+                <div style={{ position: 'absolute', inset: -14, borderRadius: '50%', border: '1px solid rgba(28,74,96,0.13)' }} />
                 <div style={{
                   width: 180,
                   height: 180,
@@ -197,11 +216,11 @@ export default async function HomePage() {
                 border: '1px solid #e5e5e5',
               }}
             >
-              <div style={{ padding: 'clamp(36px, 5vw, 64px)', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
-                <p style={{ fontFamily: 'var(--font-mono)', fontSize: 15, fontWeight: 600, color: '#1a1a1a', textTransform: 'uppercase', letterSpacing: '0.12em', marginBottom: 20 }}>
+              <div style={{ padding: 'clamp(28px, 3.5vw, 44px) clamp(28px, 4vw, 52px)', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+                <p style={{ fontFamily: 'var(--font-mono)', fontSize: 15, fontWeight: 600, color: '#1a1a1a', textTransform: 'uppercase', letterSpacing: '0.12em', marginBottom: 16 }}>
                   {t('sections.subscribeLabel')}
                 </p>
-                <p style={{ fontFamily: 'var(--font-sans)', fontSize: 15, color: '#4a4a4a', lineHeight: 1.8, fontWeight: 400, marginBottom: 28, maxWidth: 420 }}>
+                <p style={{ fontFamily: 'var(--font-sans)', fontSize: 15, color: '#4a4a4a', lineHeight: 1.8, fontWeight: 400, marginBottom: 24, maxWidth: 420 }}>
                   {t('sections.subscribeDesc')}
                 </p>
                 <HomeSubscribeForm
@@ -213,8 +232,8 @@ export default async function HomePage() {
                   invalidMsg={t('sections.subscribeInvalid')}
                 />
               </div>
-              <div style={{ position: 'relative', minHeight: 260, backgroundColor: '#fafaf9' }}>
-                <SwirlTexture />
+              <div style={{ position: 'relative', minHeight: 220, backgroundColor: '#fafaf9' }}>
+                <GoldenRatioFigure />
               </div>
             </div>
           </ScrollReveal>

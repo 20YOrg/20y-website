@@ -21,6 +21,34 @@ export default function AxisRule({ label, ticks = 5 }: AxisRuleProps) {
           }}
         />
       ))}
+      {/* Golden-section tick — quiet nod to φ at 61.8% */}
+      <div
+        aria-hidden
+        style={{
+          position: 'absolute',
+          left: '61.803%',
+          top: '50%',
+          width: 1,
+          height: 11,
+          backgroundColor: '#B8973A',
+          transform: 'translate(-50%, -50%)',
+        }}
+      />
+      <span
+        aria-hidden
+        style={{
+          position: 'absolute',
+          left: '61.803%',
+          top: -4,
+          transform: 'translateX(-50%)',
+          fontFamily: 'var(--font-mono)',
+          fontSize: 9,
+          color: '#B8973A',
+          lineHeight: 1,
+        }}
+      >
+        φ
+      </span>
       {label && (
         <span
           style={{
