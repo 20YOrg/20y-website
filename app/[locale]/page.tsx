@@ -74,7 +74,7 @@ export default async function HomePage() {
           </ScrollReveal>
         </section>
 
-        <div className="mx-auto px-5 md:px-8" style={{ maxWidth: 1000 }}>
+        <div className="mx-auto px-5 md:px-8" style={{ maxWidth: 1140 }}>
           <AxisRule ticks={7} />
         </div>
 
@@ -116,7 +116,7 @@ export default async function HomePage() {
         </div>
 
         {/* Investors — global reach, dotted world map */}
-        <div className="mx-auto px-5 md:px-8 pb-24 md:pb-32" style={{ maxWidth: 1000 }}>
+        <div className="mx-auto px-5 md:px-8 pb-24 md:pb-32" style={{ maxWidth: 1140 }}>
           <ScrollReveal immediate delay={100}>
             <p style={{ ...MONO_LABEL, textAlign: 'center', marginBottom: 28 }}>
               {t('investorsLabel')}
@@ -126,7 +126,7 @@ export default async function HomePage() {
         </div>
 
         {/* Founder highlight — pattern recognition proof point */}
-        <div className="mx-auto px-5 md:px-8 pb-24 md:pb-32" style={{ maxWidth: 760 }}>
+        <div className="mx-auto px-5 md:px-8 pb-24 md:pb-32" style={{ maxWidth: 1140 }}>
           <ScrollReveal immediate delay={100}>
             <div style={{ textAlign: 'center' }}>
               <p style={{ ...MONO_LABEL, marginBottom: 14 }}>
@@ -151,7 +151,7 @@ export default async function HomePage() {
         </div>
 
         {/* Our Ethos */}
-        <div className="mx-auto px-5 md:px-8 pb-24 md:pb-32" style={{ maxWidth: 960 }}>
+        <div className="mx-auto px-5 md:px-8 pb-24 md:pb-32" style={{ maxWidth: 1140 }}>
           <section style={{ textAlign: 'center' }}>
             <div style={{ maxWidth: 640, margin: '0 auto', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
 

@@ -266,8 +266,14 @@ function PrinciplesV2() {
 
       <style>{`
         .principles-v2-shell {
-          width: min(1180px, calc(100% - 40px));
+          width: min(1100px, calc(100% - 40px));
           margin: 0 auto;
+        }
+
+        @media (min-width: 768px) {
+          .principles-v2-shell {
+            width: min(1076px, calc(100% - 64px));
+          }
         }
 
         .principles-v2-hero {
@@ -788,10 +794,6 @@ function PrinciplesV2() {
         }
 
         @media (max-width: 760px) {
-          .principles-v2-shell {
-            width: min(100% - 28px, 1180px);
-          }
-
           .principles-v2-hero {
             min-height: auto;
             padding-top: 36px;

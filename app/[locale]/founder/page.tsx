@@ -13,7 +13,7 @@ function FounderContent() {
   return (
     <div
       className="mx-auto px-5 md:px-8 py-14 md:py-24"
-      style={{ maxWidth: 960 }}
+      style={{ maxWidth: 800 }}
     >
       <h1
         style={{

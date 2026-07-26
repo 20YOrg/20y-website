@@ -164,7 +164,7 @@ export default function Navigation() {
       {/* Main bar */}
       <nav
         className="mx-auto flex items-center justify-between px-5 md:px-8"
-        style={{ maxWidth: 1200, height: 64 }}
+        style={{ maxWidth: 1140, height: 64 }}
       >
         {/* Logo */}
         <Link

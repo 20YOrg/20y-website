@@ -64,7 +64,7 @@ export default function Footer() {
       {/* Main columns */}
       <div
         className="mx-auto px-5 md:px-8 py-12 md:py-16 grid grid-cols-2 md:grid-cols-4 gap-10 md:gap-8"
-        style={{ maxWidth: 1200 }}
+        style={{ maxWidth: 1140 }}
       >
         {/* Col 1 — Brand */}
         <div className="col-span-2 md:col-span-1">
@@ -208,13 +208,13 @@ export default function Footer() {
       </div>
 
       {/* Bottom legal strip */}
-      <div className="mx-auto px-5 md:px-8" style={{ maxWidth: 1200 }}>
+      <div className="mx-auto px-5 md:px-8" style={{ maxWidth: 1140 }}>
         <div style={{ borderTop: '1px solid #e8e8e5' }} />
       </div>
       <div>
         <div
           className="mx-auto px-5 md:px-8 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1"
-          style={{ maxWidth: 1200 }}
+          style={{ maxWidth: 1140 }}
         >
           <p
             style={{
