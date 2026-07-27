@@ -37,17 +37,42 @@ export default function GoldenRatioFigure() {
         <text x={292} y={68} fontFamily="var(--font-mono)" fontSize="12" fill="#8a8a8a">1/φ</text>
         <text x={296} y={200} fontFamily="var(--font-mono)" fontSize="11" fill="#8a8a8a">1/φ²</text>
       </g>
-      <text
-        x={VIEW_W / 2}
-        y={VIEW_H - 22}
-        textAnchor="middle"
-        fontFamily="var(--font-mono)"
-        fontSize="11"
-        letterSpacing="0.12em"
-        fill="#8a8a8a"
-      >
-        φ = 1.6180339887…
-      </text>
+      {/* (a + b) / a = a / b = φ — the defining relation, not the decimal.
+          Same approach as before: one local coordinate system (numerator
+          baseline at y=0, bar at y=8, denominator baseline at y=20, "="
+          signs and the final φ vertically centered on the bar at y=11),
+          translated into place as a single unit. */}
+      <g transform="translate(236, 289)">
+        {/* Fraction 1: (a + b) / a */}
+        <text x={16} y={0} textAnchor="middle" fontFamily="var(--font-mono)" fontSize="10" fill="#8a8a8a">
+          a + b
+        </text>
+        <line x1={0} y1={8} x2={32} y2={8} stroke="#8a8a8a" strokeWidth="0.75" />
+        <text x={16} y={20} textAnchor="middle" fontFamily="var(--font-mono)" fontSize="10" fill="#8a8a8a">
+          a
+        </text>
+
+        <text x={42} y={11} textAnchor="middle" fontFamily="var(--font-mono)" fontSize="11" fill="#8a8a8a">
+          =
+        </text>
+
+        {/* Fraction 2: a / b */}
+        <text x={55} y={0} textAnchor="middle" fontFamily="var(--font-mono)" fontSize="10" fill="#8a8a8a">
+          a
+        </text>
+        <line x1={50} y1={8} x2={60} y2={8} stroke="#8a8a8a" strokeWidth="0.75" />
+        <text x={55} y={20} textAnchor="middle" fontFamily="var(--font-mono)" fontSize="10" fill="#8a8a8a">
+          b
+        </text>
+
+        <text x={70} y={11} textAnchor="middle" fontFamily="var(--font-mono)" fontSize="11" fill="#8a8a8a">
+          =
+        </text>
+
+        <text x={82} y={11} textAnchor="middle" fontFamily="var(--font-mono)" fontSize="13" fill="#8a8a8a">
+          φ
+        </text>
+      </g>
     </svg>
   )
 }
