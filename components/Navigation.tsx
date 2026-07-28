@@ -179,7 +179,7 @@ export default function Navigation() {
             letterSpacing: '0.1em',
           }}
         >
-          2ØY FUND
+          2ØY
         </Link>
 
         {/* Desktop center links */}

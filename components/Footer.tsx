@@ -82,7 +82,7 @@ export default function Footer() {
               letterSpacing: '0.02em',
             }}
           >
-            2ØY Fund
+            2ØY
           </Link>
           <p
             style={{
@@ -226,7 +226,7 @@ export default function Footer() {
               textTransform: 'uppercase',
             }}
           >
-            © {new Date().getFullYear()} 2ØY Fund. All rights reserved.
+            © {new Date().getFullYear()} 2ØY. All rights reserved.
           </p>
         </div>
       </div>

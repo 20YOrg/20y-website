@@ -26,7 +26,7 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: '2ØY Fund',
+  title: '2ØY',
   description: 'A twenty-year horizon in digital asset management.',
 }
 
