@@ -9,6 +9,9 @@ import HalvingTimelineChart from './charts/HalvingTimelineChart'
 import BtcEthQ2Chart from './charts/BtcEthQ2Chart'
 import FearGreedQ2Chart from './charts/FearGreedQ2Chart'
 import RwaGrowthQ2Chart from './charts/RwaGrowthQ2Chart'
+import FearGreedSep26Chart from './charts/FearGreedSep26Chart'
+import UnitBtcWeightSep26Chart from './charts/UnitBtcWeightSep26Chart'
+import Hip3RwaOiSep26Chart from './charts/Hip3RwaOiSep26Chart'
 
 /* ── Chart registry ───────────────────────────────────────
    To add a new chart:
@@ -25,9 +28,14 @@ const CHARTS: Record<string, ComponentType> = {
   'btc-eth-q2':        BtcEthQ2Chart,
   'fear-greed-q2':     FearGreedQ2Chart,
   'rwa-growth-q2':     RwaGrowthQ2Chart,
+  'fear-greed-sep26':      FearGreedSep26Chart,
+  'unit-btc-weight-sep26': UnitBtcWeightSep26Chart,
+  'hip3-rwa-oi-sep26':     Hip3RwaOiSep26Chart,
 }
 
-const SHORTCODE = /\{\{chart:([^}]+)\}\}/g
+// Accept full-width ｛｝： too — typing the placeholder with a Chinese IME
+// produces those instead of ASCII {}:.
+const SHORTCODE = /[{｛]{2}chart[:：]([^}｝]+)[}｝]{2}/g
 
 export default function ReportContent({ html }: { html: string }) {
   // Split content by {{chart:xxx}} placeholders

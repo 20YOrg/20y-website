@@ -31,7 +31,8 @@ function parseSegments(html: string): Array<{ type: 'html'; content: string } | 
   const segments: Array<{ type: 'html'; content: string } | { type: 'chart'; id: string }> = []
   // Match any name inside {{chart:...}}, then normalize dashes: Directus's
   // rich-text editor may turn hyphens into en/em dashes (U+2013, U+2014, …).
-  const regex = /\{\{chart:([^}]+)\}\}/g
+  // Full-width ｛｝： (from a Chinese IME) are accepted as well.
+  const regex = /[{｛]{2}chart[:：]([^}｝]+)[}｝]{2}/g
   let last = 0
   let match: RegExpExecArray | null
 
