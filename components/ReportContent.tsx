@@ -12,6 +12,9 @@ import RwaGrowthQ2Chart from './charts/RwaGrowthQ2Chart'
 import FearGreedSep26Chart from './charts/FearGreedSep26Chart'
 import UnitBtcWeightSep26Chart from './charts/UnitBtcWeightSep26Chart'
 import Hip3RwaOiSep26Chart from './charts/Hip3RwaOiSep26Chart'
+import FearGreedDec26Chart from './charts/FearGreedDec26Chart'
+import HyperliquidLongShortDec26Chart from './charts/HyperliquidLongShortDec26Chart'
+import BtcDrawdownCyclesDec26Chart from './charts/BtcDrawdownCyclesDec26Chart'
 
 /* ── Chart registry ───────────────────────────────────────
    To add a new chart:
@@ -31,6 +34,9 @@ const CHARTS: Record<string, ComponentType> = {
   'fear-greed-sep26':      FearGreedSep26Chart,
   'unit-btc-weight-sep26': UnitBtcWeightSep26Chart,
   'hip3-rwa-oi-sep26':     Hip3RwaOiSep26Chart,
+  'fear-greed-dec26':             FearGreedDec26Chart,
+  'hyperliquid-long-short-dec26': HyperliquidLongShortDec26Chart,
+  'btc-drawdown-cycles-dec26':    BtcDrawdownCyclesDec26Chart,
 }
 
 // Accept full-width ｛｝： too — typing the placeholder with a Chinese IME
