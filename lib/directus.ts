@@ -62,7 +62,7 @@ export async function getPublishedResearchPosts(locale = 'en'): Promise<Research
       `${BASE}/items/research_posts?filter[status][_eq]=published&sort=-publish_date`,
       {
         headers: { Authorization: `Bearer ${TOKEN}` },
-        next: { revalidate: 3600 },
+        next: { revalidate: 60 },
       }
     )
     if (!res.ok) return []
@@ -81,7 +81,7 @@ export async function getResearchPostBySlug(slug: string, locale = 'en'): Promis
       `${BASE}/items/research_posts?filter[slug][_eq]=${encodeURIComponent(slug)}&filter[status][_eq]=published&limit=1`,
       {
         headers: { Authorization: `Bearer ${TOKEN}` },
-        next: { revalidate: 3600 },
+        next: { revalidate: 60 },
       }
     )
     if (!res.ok) return null
