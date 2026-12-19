@@ -96,7 +96,7 @@ function useBarChart(
 }
 
 const fmtGrowth = (v: number) => `~${Math.round(v)}%`
-const fmtDrawdown = (v: number) => `${Math.round(v)}%`
+const fmtDrawdown = (v: number) => `${Number.isInteger(v) ? v : v.toFixed(1)}%`
 
 export default function CycleCompressionChart() {
   const growthRef = useRef<HTMLCanvasElement>(null)
@@ -116,8 +116,8 @@ export default function CycleCompressionChart() {
         </div>
       </div>
       <p style={{ fontSize: 11, color: GRAY, marginTop: 10, lineHeight: 1.5 }}>
-        Left: compound annual growth between consecutive intraday cycle lows ($2.10, $175, $3,122, $15,476, $40,800).
-        Right: decline from each cycle peak to the following low (Digital Surge; 2026 own calculation from $124,720).
+        Left: compound annual growth between consecutive intraday cycle lows ($2.10, ~$170, ~$3,200, $15,516, ~$40,800).
+        Right: decline from each cycle peak to the following low, as in the December 2026 market report.
         *Treats the December 2026 low of $40,800 as the cycle bottom, by assumption.
       </p>
     </div>

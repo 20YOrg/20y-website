@@ -15,18 +15,20 @@
  * x is a decimal year (e.g. 2017.96) so the chart needs no date adapter.
  *
  * CYCLE MARKERS
+ * Cycle tops and lows from 2013 onward match the December 2026 market report
+ * (BtcDrawdownCyclesDec26Chart) so the site uses one set of figures.
  * Marker values are intraday extremes from the cited sources, so they can sit
  * slightly above (tops) or below (bottoms) the weekly-close line.
  * - 2011 top  $32      Mt. Gox, June 2011 (widely cited intraday high ~$31.91)
  * - 2011 low  $2.10    18 Nov 2011, Nasdaq / CoinMetrics ("Bitcoin Bear Markets: What, Why, When?")
- * - 2013 top  ~$1,150  Dec 2013 (CoinMarketCap ~$1,149; CoinMetrics $1,135)
- * - 2015 low  ~$175    14 Jan 2015, Nasdaq / CoinMetrics
- * - 2017 top  $19,783  17 Dec 2017, CoinDesk BPI (Fortune, 17 Dec 2017). Some exchanges,
- *                      notably in South Korea, printed above $20,000.
- * - 2018 low  $3,122   Dec 2018 (Digital Surge cycle report)
- * - 2021 top  $69,044  10 Nov 2021
- * - 2022 low  $15,476  Nov 2022
- * - 2025 top  $124,720 5 Oct 2025 (Macrotrends; some exchanges ~$126,000)
+ * - 2013 top  ~$1,150  Dec 2013
+ * - 2015 low  ~$170    Jan 2015
+ * - 2017 top  $19,783  17 Dec 2017, CoinDesk BPI (Fortune, 17 Dec 2017); ~$19,800 in the
+ *                      market report. Some exchanges, notably in South Korea, printed above $20,000.
+ * - 2018 low  ~$3,200  Dec 2018
+ * - 2021 top  $68,906  Nov 2021
+ * - 2022 low  $15,516  Nov 2022
+ * - 2025 top  $126,200 6 Oct 2025
  * - 2026 low  $40,800  5 Dec 2026, intraday (CoinDesk, 16 Dec 2026; Coinbase/Binance).
  *                      Treated as the cycle low by assumption; confirmed only in hindsight.
  *
@@ -42,12 +44,12 @@ export const cycleMarkers = [
   { x: 2011.4329, y: 32, label: '$32', kind: 'top' },
   { x: 2011.8795, y: 2.1, label: '$2.10', kind: 'bottom' },
   { x: 2013.9233, y: 1150, label: '$1,150', kind: 'top' },
-  { x: 2015.0356, y: 175, label: '$175', kind: 'bottom' },
-  { x: 2017.9589, y: 19783, label: '$19,783', kind: 'top' },
-  { x: 2018.9534, y: 3122, label: '$3,122', kind: 'bottom' },
-  { x: 2021.8575, y: 69044, label: '$69,044', kind: 'top' },
-  { x: 2022.8877, y: 15476, label: '$15,476', kind: 'bottom' },
-  { x: 2025.7589, y: 124720, label: '$124,720', kind: 'top' },
+  { x: 2015.0356, y: 170, label: '~$170', kind: 'bottom' },
+  { x: 2017.9589, y: 19800, label: '~$19,800', kind: 'top' },
+  { x: 2018.9534, y: 3200, label: '~$3,200', kind: 'bottom' },
+  { x: 2021.8575, y: 68906, label: '$68,906', kind: 'top' },
+  { x: 2022.8877, y: 15516, label: '$15,516', kind: 'bottom' },
+  { x: 2025.7616, y: 126200, label: '$126,200', kind: 'top' },
   { x: 2026.926, y: 40800, label: '$40,800*', kind: 'bottom' },
 ] as const;
 
